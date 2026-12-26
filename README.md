@@ -25,3 +25,6 @@ The aim of this mini project is to design and implement a college database. It w
 5. COMMIT and ROLLBACK: SQL scripts or utPLSQL
 6. Concurrency and deadlocks: two sessions in SQL Developer
 7. Data integrity (orphan records, correct counts): SQL queries
+
+## Current Status 
+1. Phase I - Requirements & ER Modeling - in progress
