@@ -94,4 +94,6 @@ This section describes about the entities, their attributes and the relationship
 ### Note
 Please find the link to my ER diagram - 
 
+![ER diagram](College-Database-ER diagram.drawio.png)
+
 
